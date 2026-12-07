@@ -1,10 +1,17 @@
 # Raidex Downloads
 
-## Latest version — 4.7.29
+## Latest version — 4.7.30
 
-[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.29)
+[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.30)
 
-### What changed in 4.7.29
+### What changed in 4.7.30
+
+- Raidex reads enemy Gold, Elixir and Dark Elixir more reliably. Good bases are no longer skipped as unreadable when base decorations touch the numbers or snow sits behind the loot label.
+- **Clan Castle Revive** is now used when your Clan Castle holds Revive spells.
+- Raidex reads your own Elixir correctly where the storage bar changes colour, so runs no longer stop on a wrong amount.
+- A run that starts on the **Star Bonus** chest now opens it and continues instead of stopping.
+
+### Included from 4.7.29
 
 - With **Auto Donate** on, Raidex no longer taps **Scout** on a friendly challenge in Clan Chat. It now taps only a real **Donate** button.
 - If another player's village opens, Raidex presses **Return Home** and continues instead of stopping the run.
