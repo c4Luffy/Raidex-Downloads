@@ -1,10 +1,17 @@
 # Raidex Downloads
 
-## Latest version — 4.7.30
+## Latest version — 4.7.31
 
-[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.30)
+[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.31)
 
-### What changed in 4.7.30
+### What changed in 4.7.31
+
+- Auto Request gives Clan Chat time to load and looks for the free Request button across the open panel.
+- Switching villages waits for the destination to settle and can clear a Star Bonus reward that blocks travel.
+- Normal farming can resume after an unreadable opponent if Raidex confirms it has returned home.
+- If a battle finishes while Raidex is checking a spell placement, it handles the results and returns home.
+
+### Included from 4.7.30
 
 - Raidex reads enemy Gold, Elixir and Dark Elixir more reliably. Good bases are no longer skipped as unreadable when base decorations touch the numbers or snow sits behind the loot label.
 - **Clan Castle Revive** is now used when your Clan Castle holds Revive spells.
