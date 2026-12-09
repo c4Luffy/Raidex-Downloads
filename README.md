@@ -1,10 +1,14 @@
 # Raidex Downloads
 
-## Latest version — 4.7.31
+## Latest version — 4.7.32
 
-[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.31)
+[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.32)
 
-### What changed in 4.7.31
+### What changed in 4.7.32
+
+- Auto Request now recognizes the smaller Request button in Clan Chat.
+
+### Included from 4.7.31
 
 - Auto Request gives Clan Chat time to load and looks for the free Request button across the open panel.
 - Switching villages waits for the destination to settle and can clear a Star Bonus reward that blocks travel.
