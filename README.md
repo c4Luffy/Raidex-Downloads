@@ -1,10 +1,18 @@
 # Raidex Downloads
 
-## Latest version — 4.7.32
+## Latest version — 4.7.33
 
-[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.32)
+[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.33)
 
-### What changed in 4.7.32
+### What changed in 4.7.33
+
+- Raidex retries brief locks on the saved profile settings file.
+- Hero ability checks take fresh screenshots when the battle is unclear. Raidex can reopen Clash if recovery stalls and stops with a clear message if Clash is open on another device.
+- Normal farming can continue after repeated unreadable enemy loot once Raidex confirms it has returned home.
+- Account rotation can switch to the next eligible account when storage is still full after upgrades.
+- Support reports include the full Raidex release number.
+
+### Included from 4.7.32
 
 - Auto Request now recognizes the smaller Request button in Clan Chat.
 
