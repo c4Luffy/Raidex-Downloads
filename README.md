@@ -1,10 +1,15 @@
 # Raidex Downloads
 
-## Latest version — 4.7.35
+## Latest version — 4.7.36
 
-[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.35)
+[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.36)
 
-### What changed in 4.7.35
+### What changed in 4.7.36
+
+- Instances has an Auto restart option for each profile. It starts on and you can turn it off at any time.
+- After a recoverable error or a detected automation crash, Raidex can reopen Clash and resume the same profile. It still allows up to two restarts in ten minutes.
+
+### Included from 4.7.35
 
 - Craft Event now reads full material balances correctly and checks Orders every five completed attacks.
 - Raidex crafts free orders it can afford. Once all available orders show Refresh, it returns home and stops farming. A locked bonus order is skipped.
