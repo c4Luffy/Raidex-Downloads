@@ -1,10 +1,15 @@
 # Raidex Downloads
 
-## Latest version — 4.7.34
+## Latest version — 4.7.35
 
-[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.34)
+[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.35)
 
-### What changed in 4.7.34
+### What changed in 4.7.35
+
+- Craft Event now reads full material balances correctly and checks Orders every five completed attacks.
+- Raidex crafts free orders it can afford. Once all available orders show Refresh, it returns home and stops farming. A locked bonus order is skipped.
+
+### Included from 4.7.34
 
 - Enable Craft Event under Automation → Events to pick Wood, Rock, Clay or Rune by name, at most once per material per battle.
 - Every five finished attacks, Craft Event checks the four balances. With at least 500 Wood, 500 Rock, 500 Clay and 125 Rune, it crafts affordable free orders. It leaves gem refreshes and the paid slot alone.
