@@ -1,10 +1,16 @@
 # Raidex Downloads
 
-## Latest version — 4.7.33
+## Latest version — 4.7.34
 
-[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.33)
+[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.34)
 
-### What changed in 4.7.33
+### What changed in 4.7.34
+
+- Enable Craft Event under Automation → Events to pick Wood, Rock, Clay or Rune by name, at most once per material per battle.
+- Every five finished attacks, Craft Event checks the four balances. With at least 500 Wood, 500 Rock, 500 Clay and 125 Rune, it crafts affordable free orders. It leaves gem refreshes and the paid slot alone.
+- When a reward changes the army bar, the attack checks the spell again before placing it.
+
+### Included from 4.7.33
 
 - Raidex retries brief locks on the saved profile settings file.
 - Hero ability checks take fresh screenshots when the battle is unclear. Raidex can reopen Clash if recovery stalls and stops with a clear message if Clash is open on another device.
