@@ -1,10 +1,16 @@
 # Raidex Downloads
 
-## Latest version — 4.7.36
+## Latest version — 4.7.37
 
-[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.36)
+[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.37)
 
-### What changed in 4.7.36
+### What changed in 4.7.37
+
+- Builder Base can keep farming without storage limits. If your settings need limits, Raidex tells you what to enter.
+- Raidex checks the boat again before tapping and adjusts the view when returning home.
+- Auto restart is above Start ready in Instances. It can now recover from more attack errors, including stuck spell cards.
+
+### Included from 4.7.36
 
 - Instances has an Auto restart option for each profile. It starts on and you can turn it off at any time.
 - After a recoverable error or a detected automation crash, Raidex can reopen Clash and resume the same profile. It still allows up to two restarts in ten minutes.
