@@ -1,10 +1,15 @@
 # Raidex Downloads
 
-## Latest version — 4.7.37
+## Latest version — 4.7.38
 
-[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.37)
+[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.38)
 
-### What changed in 4.7.37
+### What changed in 4.7.38
+
+- Raidex now looks for the Blizzard Axe after the Barbarian King lands.
+- The first use follows your King timer. Raidex waits at least three seconds between taps, up to three uses, while your army keeps deploying.
+
+### Included from 4.7.37
 
 - Builder Base can keep farming without storage limits. If your settings need limits, Raidex tells you what to enter.
 - Raidex checks the boat again before tapping and adjusts the view when returning home.
