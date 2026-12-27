@@ -1,10 +1,15 @@
 # Raidex Downloads
 
-## Latest version — 4.7.43
+## Latest version — 4.7.44
 
-[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.43)
+[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.44)
 
-### What changed in 4.7.43
+### What changed in 4.7.44
+
+- Raidex can now open Clan Games even when a notification covers the Events calendar.
+- Raidex gives the Events screen time to open. With Auto restart on, it can reopen Clash if it loses the Clan Games screen.
+
+### Included from 4.7.43
 
 - Starting in Builder Base Area 2? Raidex now takes the tunnel back to Area 1 before starting.
 - Already on the Builder Hall side? Raidex leaves you there.
