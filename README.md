@@ -1,10 +1,15 @@
 # Raidex Downloads
 
-## Latest version — 4.7.42
+## Latest version — 4.7.43
 
-[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.42)
+[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.43)
 
-### What changed in 4.7.42
+### What changed in 4.7.43
+
+- Starting in Builder Base Area 2? Raidex now takes the tunnel back to Area 1 before starting.
+- Already on the Builder Hall side? Raidex leaves you there.
+
+### Included from 4.7.42
 
 - Raidex automatically selects MuMu when it finds just one available device and your profile has none assigned.
 - If you have multiple devices, choose one under Profiles → Device & connection. Closed MuMu instances now appear in the list too.
