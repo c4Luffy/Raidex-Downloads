@@ -1,10 +1,16 @@
 # Raidex Downloads
 
-## Latest version — 4.7.41
+## Latest version — 4.7.42
 
-[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.41)
+[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.42)
 
-### What changed in 4.7.41
+### What changed in 4.7.42
+
+- Raidex automatically selects MuMu when it finds just one available device and your profile has none assigned.
+- If you have multiple devices, choose one under Profiles → Device & connection. Closed MuMu instances now appear in the list too.
+- Raidex keeps existing device assignments and leaves devices used by another profile alone.
+
+### Included from 4.7.41
 
 - Builder Base can now use its only builder for buildings and heroes after checking walls.
 - Raidex also checks for full Builder storage bars when saved limits are too high.
