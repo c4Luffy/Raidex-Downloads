@@ -7,6 +7,7 @@
 ### What changed in 4.7.44
 
 - Raidex can now open Clan Games even when a notification covers the Events calendar.
+- Raidex can now continue Mortar Mauling when the challenge title is hard to read.
 - Raidex gives the Events screen time to open. With Auto restart on, it can reopen Clash if it loses the Clan Games screen.
 
 ### Included from 4.7.43
