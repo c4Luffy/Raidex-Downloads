@@ -1,10 +1,15 @@
 # Raidex Downloads
 
-## Latest version — 4.7.44
+## Latest version — 4.7.45
 
-[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.44)
+[Download for Windows x64](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip) · [SHA-256 checksum](https://github.com/c4Luffy/Raidex-Downloads/releases/latest/download/Raidex.CoC.Automation-win-x64.zip.sha256) · [Release notes](https://github.com/c4Luffy/Raidex-Downloads/releases/tag/v4.7.45)
 
-### What changed in 4.7.44
+### What changed in 4.7.45
+
+- Rage goes first and targets your troops.
+- Freeze looks for defenses near the fight. Raidex holds the spell if it cannot find a clear target.
+
+### Included from 4.7.44
 
 - Raidex can now open Clan Games even when a notification covers the Events calendar.
 - Raidex can now continue Mortar Mauling when the challenge title is hard to read.
